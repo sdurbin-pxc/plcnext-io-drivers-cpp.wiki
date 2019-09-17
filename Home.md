@@ -14,7 +14,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     PN# 2702072, AXL F AI2 AO2 1H  
     PN# 1035429, AXL F AI2 AO2 XC 1H  
 
-  * AXLF_AI4_I
+  * AXLF_AI4_I  
     PN# 2688491, AXL F AI4 I 1H  
     PN# 2702007, AXL F AI4 I XC 1H  
 
@@ -38,9 +38,13 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     PN# 2688310, AXL F DI16/1 1H  
     PN# 2701722, AXL F DI16/1 HS 1H  
     PN# 2688022, AXL F DI16/4 2F  
-    PN# 2701224, AXL F DI16/4 XC 2F
+    PN# 2701224, AXL F DI16/4 XC 2F  
 
-  * AXLF_DI8
+  * AXLF_DI8  
+    PN# 2700684, AXL F DI8/2 110/220DC 1F  
+    PN# 2702783, AXL F DI8/2 24DC 1F  
+    PN# 2702654, AXL F DI8/2 48/60DC 1F  
+
   * AXLF_DI8DO8
   * AXLF_DO8
   * AXLF_RTD4
