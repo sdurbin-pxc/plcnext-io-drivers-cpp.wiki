@@ -28,5 +28,18 @@ Get diagnostics information about the AXC2152 system and associated I/O modules.
  
 **Returns**:  DiagnosticsInfo  
  
-A structure with three data members:  status, param1, param2. Details of the meaning of these data members can be found in the following DiagnosticsInfo structure description. 
+A structure with three data members:  status, param1, param2. Details of the meaning of these data members can be found in the following DiagnosticsInfo structure description.  
+
+---
+
+### initialize(void)  
+ 
+Attach the class to the shared memory of the driver.  Note:  This function is called in the constructor, you should only have to call this if the *isInitialized* function returns false;
+ 
+**Parameters**: None 
+ 
+**Returns**:  bool
+ 
+**true**: Successful initialization of bus communication.
+**false**: Initialization failed.  Error is retrieved by calling *getInitializationError()*  
  
