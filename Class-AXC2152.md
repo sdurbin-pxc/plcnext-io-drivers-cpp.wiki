@@ -2,13 +2,13 @@ The AXC2152 is the main class that connects to the PLCnext runtime’s shared me
 
 ## Constructor  
  
-### AXC2152(void)  
+#### AXC2152(void)  
  
 The constructor initializes the memory mapping to attach to the I/O module driver and attempts to scan the available modules. If the mapping or scanning of the modules fail, the initialized property will be set to false, and the corresponding error will be reflected in initError.  To re-attempt initialization, the initialize function can be called.  
 
 ## Public Functions  
  
-### getModules(void):  const vector<AXLModule*>  
+#### getModules(void):  const vector<AXLModule*>  
  
 Get the I/O modules that are physically attached to the AXC2152 and have successfully been scanned in the initialize function.  
  
