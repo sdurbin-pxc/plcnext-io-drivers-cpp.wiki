@@ -7,8 +7,8 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 * AXC2152  
 * AXLModule  
 * Module Specific Classes:
-  * AXLF_AI2AO2
-    * sdf
+  * AXLF_AI2AO2  
+    part numbers:
   * AXLF_AI4_I
   * AXLF_AI4_U
   * AXLF AI8
