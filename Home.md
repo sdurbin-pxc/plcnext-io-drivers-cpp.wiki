@@ -54,7 +54,17 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     PN# 2688381, AXL F DO8/2 2A 1H  
     PN# 1035427, AXL F DO8/2 2A XC 1H  
 
-  * AXLF_RTD4
-  * AXLF_RTD8
-  * AXLF_UTH4
-  * AXLF_UTH8
+  * AXLF_RTD4  
+    PN# 2688556, AXL F RTD4 1H  
+    PN# 1035430, AXL F RTD4 XC 1H  
+
+  * AXLF_RTD8  
+    PN# 2688077, AXL F RTD8 1F  
+    PN# 2701235, AXL F RTD8 XC 1F  
+
+  * AXLF_UTH4  
+    PN# 2688598, AXL F UTH4 1H  
+
+  * AXLF_UTH8  
+    PN# 2688417, AXL F UTH8 1F  
+    PN# 2702464, AXL F UTH8 XC 1F  
