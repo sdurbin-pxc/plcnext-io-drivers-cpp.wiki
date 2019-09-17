@@ -13,7 +13,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     The following classes are inherited from AXLModule.  
     The supported module part number and names are listed under the class for reference.
 
-  * AXLF_AI2AO2  
+  * [AXLF_AI2AO2](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_AI2AO2)  
     PN# 2702072, AXL F AI2 AO2 1H  
     PN# 1035429, AXL F AI2 AO2 XC 1H  
 
