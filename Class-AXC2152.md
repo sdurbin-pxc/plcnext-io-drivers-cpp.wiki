@@ -36,27 +36,27 @@ A structure with three data members:  status, param1, param2. Details of the mea
  
 Attach the class to the shared memory of the driver.  Note:  This function is called in the constructor, you should only have to call this if the *isInitialized* function returns false;
  
-**Parameters**: None 
+**Parameters**: None   
  
-**Returns**:  bool
+**Returns**:  bool  
  
-**true**: Successful initialization of bus communication.
+**true**: Successful initialization of bus communication.  
 **false**: Initialization failed.  Error is retrieved by calling *getInitializationError()*  
 
 ---
 
 ### getInitializationError(void)  
  
-Get the error returned by the initialization function. This getter exists so you can catch an initialization error from the constructor.
+Get the error returned by the initialization function. This getter exists so you can catch an initialization error from the constructor.  
  
-**Parameters**: None 
+**Parameters**: None  
  
-**Returns**:  uint
+**Returns**:  uint  
  
-**0**: No Error.
-**1**: Couldn't open the shared memory file.
-**2**: Couldn't create a memory map to the shared memory.
-**3**: Not initialized yet.
+**0**: No Error.  
+**1**: Couldn't open the shared memory file.  
+**2**: Couldn't create a memory map to the shared memory.  
+**3**: Not initialized yet.  
 
 ---
 
