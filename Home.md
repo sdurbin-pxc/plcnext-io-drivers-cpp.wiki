@@ -12,4 +12,12 @@ Welcome to the plcnext-io-drivers-cpp wiki!
   * AXLF_AI4_U
   * AXLF AI8
   * AXLF_AO4
-  * AXLF
+  * AXLF_CNT
+  * AXLF_DI16
+  * AXLF_DI8
+  * AXLF_DI8DO8
+  * AXLF_DO8
+  * AXLF_RTD4
+  * AXLF_RTD8
+  * AXLF_UTH4
+  * AXLF_UTH8
