@@ -6,9 +6,12 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 * AXC2152  
 * AXLModule  
-* Module Specific Classes:
+* Module Specific Classes:  
+
   * AXLF_AI2AO2  
-    part numbers:
+    PN# 2702072, Name: AXL F AI2 AO2 1H
+    PN# 1035429, Name: AXL F AI2 AO2 XC 1H  
+
   * AXLF_AI4_I
   * AXLF_AI4_U
   * AXLF AI8
