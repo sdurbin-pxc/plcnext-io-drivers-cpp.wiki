@@ -9,7 +9,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 * Module Specific Classes:  
 
   * AXLF_AI2AO2  
-    PN# 2702072, Name: AXL F AI2 AO2 1H
+    PN# 2702072, Name: AXL F AI2 AO2 1H  
     PN# 1035429, Name: AXL F AI2 AO2 XC 1H  
 
   * AXLF_AI4_I
