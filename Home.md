@@ -8,7 +8,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 * [AXLModule](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLModule)  
 
-* Module Specific Classes
+* **Module Specific Classes**:
 
     The following classes are inherited from AXLModule.  
     The supported module part number and names are listed under the class for reference.
