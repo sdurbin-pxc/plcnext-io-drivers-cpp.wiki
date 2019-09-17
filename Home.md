@@ -11,15 +11,35 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 * Module Specific Classes:  
 
   * AXLF_AI2AO2  
-    PN# 2702072, Name: AXL F AI2 AO2 1H  
-    PN# 1035429, Name: AXL F AI2 AO2 XC 1H  
+    PN# 2702072, AXL F AI2 AO2 1H  
+    PN# 1035429, AXL F AI2 AO2 XC 1H  
 
   * AXLF_AI4_I
-  * AXLF_AI4_U
-  * AXLF AI8
-  * AXLF_AO4
-  * AXLF_CNT
-  * AXLF_DI16
+    PN# 2688491, AXL F AI4 I 1H  
+    PN# 2702007, AXL F AI4 I XC 1H  
+
+  * AXLF_AI4_U  
+    PN# 2688501, AXL F AI4 U 1H  
+    PN# 2702008, AXL F AI4 U XC 1H  
+
+  * AXLF AI8  
+    PN# 2688064, AXL F AI8 1F  
+    PN# 2701232, AXL F AI8 XC 1F  
+
+  * AXLF_AO4  
+    PN# 2688527, AXL F AO4 1H  
+    PN# 2702152, AXL F AO4 XC 1H  
+
+  * AXLF_CNT  
+    PN# 2688093, AXL F CNT2 INC2 1F  
+    PN# 2701239, AXL F CNT2 INC2 XC 1F  
+
+  * AXLF_DI16  
+    PN# 2688310, AXL F DI16/1 1H  
+    PN# 2701722, AXL F DI16/1 HS 1H  
+    PN# 2688022, AXL F DI16/4 2F  
+    PN# 2701224, AXL F DI16/4 XC 2F
+
   * AXLF_DI8
   * AXLF_DI8DO8
   * AXLF_DO8
