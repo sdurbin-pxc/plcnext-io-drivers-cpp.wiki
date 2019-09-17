@@ -8,7 +8,7 @@ The constructor initializes the memory mapping to attach to the I/O module drive
 
 ## Public Functions  
  
-###getModules(void):  const vector<AXLModule*>  
+### getModules(void):  const vector<AXLModule*>  
  
 Get the I/O modules that are physically attached to the AXC2152 and have successfully been scanned in the initialize function.  
  
