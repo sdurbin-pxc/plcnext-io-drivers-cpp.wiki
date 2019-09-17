@@ -8,25 +8,25 @@ The constructor initializes the memory mapping to attach to the I/O module drive
 
 ## Public Functions  
 
-### getModules(void):  const vector<AXLModule*>  
+### getModules(void)
  
 Get the I/O modules that are physically attached to the AXC2152 and have successfully been scanned in the initialize function.  
  
 **Parameters**: None  
  
-**Returns**:  
+**Returns**:  const vector<AXLModule*>  
  
 A vector that contains the scanned AXLModule class objects. The order of the vector reflects the order that the associated physical I/O modules that are connected to the AXC2152.  The AXLModule classes that are returned in the vector need to be casted to the associated module class to gain functionality to the module.
 
 ---  
 
-### getDiagnosticsInfo(void):  DiagnosticsInfo 
+### getDiagnosticsInfo(void)  
  
 Get diagnostics information about the AXC2152 system and associated I/O modules. 
  
 **Parameters**: None 
  
-**Returns**: 
+**Returns**:  DiagnosticsInfo  
  
 A structure with three data members:  status, param1, param2. Details of the meaning of these data members can be found in the following DiagnosticsInfo structure description. 
  
