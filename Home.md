@@ -3,4 +3,5 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 ### [Basic Class Diagram](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Basic-Class-Diagram)
 
 ### Class Descriptions:
-..* AXC2152
+..* AXC2152 
+..* AXLModule 
