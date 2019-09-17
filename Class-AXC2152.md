@@ -42,4 +42,32 @@ Attach the class to the shared memory of the driver.  Note:  This function is ca
  
 **true**: Successful initialization of bus communication.
 **false**: Initialization failed.  Error is retrieved by calling *getInitializationError()*  
+
+---
+
+### getInitializationError(void)  
+ 
+Get the error returned by the initialization function. This getter exists so you can catch an initialization error from the constructor.
+ 
+**Parameters**: None 
+ 
+**Returns**:  uint
+ 
+**0**: No Error.
+**1**: Couldn't open the shared memory file.
+**2**: Couldn't create a memory map to the shared memory.
+**3**: Not initialized yet.
+
+---
+
+### isInitialized(void)  
+ 
+Returns if the class has been attached to the shared memory of the driver.
+ 
+**Parameters**: None 
+ 
+**Returns**:  bool
+ 
+**true**: Class is initialized.  
+**false**: Class is not initialized.  
  
