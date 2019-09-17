@@ -10,7 +10,8 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 * Module Specific Classes
 
-    The following classes are inherited from AXLModule:
+    The following classes are inherited from AXLModule.  
+    The associated module part number and names are listed with the class for reference.
 
   * AXLF_AI2AO2  
     PN# 2702072, AXL F AI2 AO2 1H  
