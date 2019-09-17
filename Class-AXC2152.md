@@ -26,7 +26,7 @@ Get diagnostics information about the AXC2152 system and associated I/O modules.
  
 **Parameters**: None 
  
-**Returns**:  DiagnosticsInfo  
+**Returns**:  DiagnosticsInfo <struct>
  
 A structure with three data members:  status, param1, param2. Details of the meaning of these data members can be found in the following DiagnosticsInfo structure description.  
 
