@@ -6,7 +6,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 * [AXC2152](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXC2152)  
 
-* AXLModule  
+* [AXLModule](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLModule)  
 
 * Module Specific Classes
 
