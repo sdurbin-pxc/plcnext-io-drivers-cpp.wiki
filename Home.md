@@ -45,8 +45,15 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     PN# 2702783, AXL F DI8/2 24DC 1F  
     PN# 2702654, AXL F DI8/2 48/60DC 1F  
 
-  * AXLF_DI8DO8
-  * AXLF_DO8
+  * AXLF_DI8DO8  
+    PN# 2701916, AXL F DI8/1 DO8/1 1H  
+    PN# 2702017, AXL F DI8/1 DO8/1 XC 1H  
+    PN# 2702071, AXL F DI8/3 DO8/3 2H  
+
+  * AXLF_DO8  
+    PN# 2688381, AXL F DO8/2 2A 1H  
+    PN# 1035427, AXL F DO8/2 2A XC 1H  
+
   * AXLF_RTD4
   * AXLF_RTD8
   * AXLF_UTH4
