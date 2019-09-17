@@ -17,7 +17,9 @@ Parameters: None
 Returns:  
  
 A vector that contains the scanned AXLModule class objects. The order of the vector reflects the order that the associated physical I/O modules that are connected to the AXC2152.  The AXLModule classes that are returned in the vector need to be casted to the associated module class to gain functionality to the module.
+
 ---  
+
 #### getDiagnosticsInfo(void):  DiagnosticsInfo 
  
 Get diagnostics information about the AXC2152 system and associated I/O modules. 
