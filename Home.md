@@ -2,13 +2,15 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 #### [Basic Class Diagram](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Basic-Class-Diagram)
 
-#### Class Descriptions:  
+#### Class Descriptions 
 
 * AXC2152  
 
 * AXLModule  
 
-* Module Specific Classes:  
+* Module Specific Classes
+
+    The following classes are inherited from AXLModule:
 
   * AXLF_AI2AO2  
     PN# 2702072, AXL F AI2 AO2 1H  
