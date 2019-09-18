@@ -45,5 +45,5 @@ AXLF_AI2AO2* ai2ao2 = dynamic_cast<AXLF_AI2AO2*>(axlModules[0]);
 double value;
 uint err = ai2ao2->ai2[0]->getValue(value);
 ```  
-*value* now contains the input value of the ai2's first channel.
+*value* now contains the input value of the ai2's first channel.  
 *err* now contains any errors on the channel or failure to read.
