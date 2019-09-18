@@ -4,7 +4,7 @@ Represents an AI2/AO2 card that is connected to an AXC 2152 controller.  This cl
 2702072 - AXL F AI2 AO2 1H  
 1035429 - AXL F AI2 AO2 XC 1H  
 
-## Inherited from: AXLModule  
+## Inherits: AXLModule  
 
 ## No Public Constructor Needed  
 
