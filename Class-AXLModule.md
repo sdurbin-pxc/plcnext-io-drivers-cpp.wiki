@@ -2,7 +2,7 @@ A class that represents the base for the derived I/O module classes. This class 
 
 ## No Public Constructor Needed
 
-These classes should only be constructed internally from the *AXC2152* class's initialization. 
+This class should only be constructed internally from the *AXC2152* class's initialization. 
 
 ## Public Functions  
 
