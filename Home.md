@@ -11,7 +11,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 * **Module Specific Classes**:
 
     The following classes are inherited from AXLModule.  
-    The associated *_Channel classes are referenced under the module classes, and contain most of the device functionality.
+    The associated *_Channel classes are referenced under the module classes, and contain most of the device functionality.  
     Also, the supported module part number and names are listed under the class for reference.
 
   * [AXLF_AI2AO2](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_AI2AO2)  
