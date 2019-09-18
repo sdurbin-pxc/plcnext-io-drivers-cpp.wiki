@@ -1,9 +1,9 @@
 Represents a DI8/DO8 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates an AXLF_DI8 and AXLF_DO8 class that represent the physical I/O.  
 
 ## Supports Part Numbers:  
-2701916 - AXL F DI8/1 DO8/1 1H
-2702017 - AXL F DI8/1 DO8/1 XC 1H
-2702071 - AXL F DI8/3 DO8/3 2H 
+2701916 - AXL F DI8/1 DO8/1 1H  
+2702017 - AXL F DI8/1 DO8/1 XC 1H  
+2702071 - AXL F DI8/3 DO8/3 2H  
 
 ## Inherits: AXLModule  
 
