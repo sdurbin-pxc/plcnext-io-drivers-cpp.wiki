@@ -16,10 +16,19 @@ All of the functionality for this module resides in the channel classes.
 
 ## Public Members  
 
-### AXL_AI2 ai2    
+### ai2: struct AXL_AI2   
 
-Note that AXL_AI2 is a structure that contains two AI2_Channel pointers. (struct { AI2_Channel* channel[2])  
+Note that AXL_AI2 is a structure that contains two AI2_Channel pointers:
 
-### AXL_AO2 ao2  
+`struct
+{
+   AI2_Channel* channel[2]
+}` 
 
-Note that AXL_AI2 is a structure that contains two AI2_Channel pointers. (struct { AI2_Channel* channel[2])  
+### ao2: struct AXL_AO2
+
+Note that AXL_AO2 is a structure that contains two AO2_Channel pointers:
+`struct
+{
+   AO2_Channel* channel[2]
+}` 
