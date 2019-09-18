@@ -18,8 +18,8 @@ Welcome to the plcnext-io-drivers-cpp wiki!
       * [AXLF_AI2_Channel](x)  
       * [AXLF_AO2_Channel](x)  
 
-        \- PN# 2702072, AXL F AI2 AO2 1H  
-        \- PN# 1035429, AXL F AI2 AO2 XC 1H  
+      \- PN# 2702072, AXL F AI2 AO2 1H  
+      \- PN# 1035429, AXL F AI2 AO2 XC 1H  
 
   * AXLF_AI4_I  
     PN# 2688491, AXL F AI4 I 1H  
