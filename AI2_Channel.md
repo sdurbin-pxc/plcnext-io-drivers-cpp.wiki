@@ -19,7 +19,7 @@ Gets the current value of the input channel.  Note that you pass in the double *
 **Returns**: uint  
   * This uint corresponds to the class' *Error* enumeration.  
 ---
-### setInputRange(ushort *inputRange*): bool  
+### setMeasuringRange(ushort *measuringRange*): bool  
  
 Sets the input type (current or voltage),  and range of the channel.  Note that voltage and current inputs require different physical wiring.  
  
@@ -54,4 +54,23 @@ Sets the number of samples that are averaged to determine the channel's input va
 **Returns**:  bool  
   * true: succeeded  
   * false: failed  
+---
+## Enumerations  
+
+### MeasuringRange
+
+```
+enum MeasuringRange
+{
+	V_0_P10    = 0,  // 0 to +10 Volts
+	V_N10_P10  = 1,  // -10 to +10 Volts
+	V_0_P5     = 2,  // 0 to +5 Volts
+	V_N5_P5    = 3,  // -5 to +5 Volts
+	mA_0_P20   = 4,  // 0 to +24 milliamps
+	mA_N20_P20 = 5,  // -20 to +20 milliamps
+	mA_P4_P20  = 6,  // +4 to +20 milliamps
+	INACTIVE   = 15  // Deactivate channel
+};
+```
+**Note**:  To stop error lights and diagnostics from occuring when a channel is not in use, set the channel to *INACTIVE*.
 ---
