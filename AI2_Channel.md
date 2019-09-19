@@ -57,7 +57,7 @@ Sets the number of samples that are averaged to determine the channel's input va
 ---
 ## Enumerations  
 
-### MeasuringRange
+### MeasuringRange  
 
 ```
 enum MeasuringRange
