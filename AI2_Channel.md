@@ -10,15 +10,34 @@ These classes should only be constructed internally from the *AXC2152* class's i
 
 ### setInputRange(ushort *inputRange*)  
  
-Sets the output type and range of the channel.  Note that voltage and current inputs require different physical wiring.  
+Sets the input type (current or voltage),  and range of the channel.  Note that voltage and current inputs require different physical wiring.  
  
 **Parameters**:  
-  * inputRange (ushort):  Input type/range to set. Defined by enumeration InputRange  
+  * inputRange (ushort):  Input type/range to set. Defined by enumeration *InputRange*  
  
 **Returns**:  bool  
   * true: succeeded  
   * false: failed  
+---
+### setFilter(ushort *filter*)  
  
-A structure with three data members:  status, param1, param2. Details of the meaning of these data members can be found in the following DiagnosticsInfo structure description.  
-
+Sets the input filter on the channel. 
+ 
+**Parameters**:  
+  * filter (ushort):  Filter frequency to set. Defined by enumeration *Filter*  
+ 
+**Returns**:  bool  
+  * true: succeeded  
+  * false: failed  
+---
+### setMeanValue(ushort *meanValue*)  
+ 
+Sets the number of samples that are averaged to determine the channel's input value.
+ 
+**Parameters**:  
+  * meanValue (ushort):  Number of samples to average. Defined by enumeration *MeanValue*    
+ 
+**Returns**:  bool  
+  * true: succeeded  
+  * false: failed  
 ---
