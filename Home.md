@@ -18,7 +18,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
          PN# 2702072, AXL F AI2 AO2 1H  
          PN# 1035429, AXL F AI2 AO2 XC 1H  
       * [AI2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/AI2_Channel)  
-      * [AO2_Channel](x)  
+      * [AO2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/AO2_Channel)  
 
   * AXLF_AI4_I  
     PN# 2688491, AXL F AI4 I 1H  
