@@ -58,7 +58,7 @@ Sets the number of samples that are averaged to determine the channel's input va
 ## Enumerations  
 
 ### MeasuringRange  
-
+**Note**:  To stop error lights and diagnostics from occuring when a channel is not in use, set the channel to *INACTIVE*.
 ```
 enum MeasuringRange
 {
@@ -72,5 +72,4 @@ enum MeasuringRange
 	INACTIVE   = 15  // Deactivate channel
 };
 ```  
-**Note**:  To stop error lights and diagnostics from occuring when a channel is not in use, set the channel to *INACTIVE*.
 ---
