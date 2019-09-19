@@ -57,6 +57,22 @@ Sets the number of samples that are averaged to determine the channel's input va
 ---
 ## Enumerations  
 
+### Error 
+```
+enum Error
+{
+	NoError         = 0x0000, // No error found.
+	InactiveChannel = 0x0001, // Channel MeasuringRange is set to Inactive
+	UnknownError    = 0x0002, // Error is unknown.
+	OverRange       = 0x8001, // Measuring range exceeded(overrange)
+	OpenCircuit     = 0x8002, // Open circuit
+	Invalid         = 0x8004, // Measured value invalid / no valid measured value available
+	SupplyVoltage   = 0x8020, // Faulty supply voltage
+	DeviceFault     = 0x8040, // Device faulty
+	UnderRange      = 0x8080  // Below measuring range(underrange)
+};
+```  
+---
 ### MeasuringRange  
 **Note**:  To stop error lights and diagnostics from occuring when a channel is not in use, set the channel to *INACTIVE*.
 ```
