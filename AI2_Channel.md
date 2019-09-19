@@ -10,7 +10,7 @@ These classes should only be constructed internally from the *AXC2152* class's i
 
 ### getValue(double& ret): uint    
  
-Gets the current value of the input channel.  Note that you pass in the double *ret* by reference, and the function returns any channel specific errors.  If there is an error on the channel, *ret* is not assigned a value.
+Gets the current value of the input channel.  Note that you pass in the double *ret* by reference.  If there is an error on the channel, *ret* is not assigned a value. The return value will have the channel's error state.
  
 **Parameters**:  
   * ret (double&):  
