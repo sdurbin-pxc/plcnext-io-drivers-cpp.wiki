@@ -71,6 +71,6 @@ enum MeasuringRange
 	mA_P4_P20  = 6,  // +4 to +20 milliamps
 	INACTIVE   = 15  // Deactivate channel
 };
-```
+```  
 **Note**:  To stop error lights and diagnostics from occuring when a channel is not in use, set the channel to *INACTIVE*.
 ---
