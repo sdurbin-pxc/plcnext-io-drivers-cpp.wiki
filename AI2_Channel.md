@@ -8,7 +8,18 @@ These classes should only be constructed internally from the *AXC2152* class's i
  
 ## Public Functions  
 
-### setInputRange(ushort *inputRange*)  
+### getValue(double& ret): uint    
+ 
+Gets the current value of the input channel.  Note that you pass in the double *ret* by reference, and the function returns any channel specific errors.  If there is an error on the channel, *ret* is not assigned a value.
+ 
+**Parameters**:  
+  * ret (double&):  
+    * Reference to a variable of type double that will have the channel's input value assigned to if the function returns *Error::NoError*.    
+ 
+**Returns**: uint  
+  * This uint corresponds to the class' *Error* enumeration.  
+---
+### setInputRange(ushort *inputRange*): bool  
  
 Sets the input type (current or voltage),  and range of the channel.  Note that voltage and current inputs require different physical wiring.  
  
@@ -20,7 +31,7 @@ Sets the input type (current or voltage),  and range of the channel.  Note that 
   * true: succeeded  
   * false: failed  
 ---
-### setFilter(ushort *filter*)  
+### setFilter(ushort *filter*): bool  
  
 Sets the input filter on the channel. 
  
@@ -32,7 +43,7 @@ Sets the input filter on the channel.
   * true: succeeded  
   * false: failed  
 ---
-### setMeanValue(ushort *meanValue*)  
+### setMeanValue(ushort *meanValue*): bool  
  
 Sets the number of samples that are averaged to determine the channel's input value.
  
