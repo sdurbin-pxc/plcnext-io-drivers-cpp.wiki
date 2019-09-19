@@ -89,3 +89,22 @@ enum MeasuringRange
 };
 ```  
 ---
+### Filter 
+```
+enum Filter 
+{
+	Hz_30  = 0,  // 30 Hz Filter
+	kHz_12 = 1   // 12 kHz Filter
+};
+```  
+---
+### MeanValue 
+```
+enum MeanValue
+{
+	Sample16 = 0, // 16 samples averaged
+	NoMean   = 1, // Instantaneous value returned
+	Sample4  = 2, // 4 samples averaged
+	Sample32 = 3  // 32 samples averaged
+};
+``` 
