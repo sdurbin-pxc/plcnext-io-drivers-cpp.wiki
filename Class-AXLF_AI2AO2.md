@@ -1,4 +1,4 @@
-Represents an AI2/AO2 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates two AI2_Channel and two AO2_Channel classes that represent the physical I/O.  
+Represents an AI2/AO2 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates two [AI2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AI2_Channel) and two [AO2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AO2_Channel) classes that represent the physical I/O.  
 
 ## Supports Part Numbers:  
 2702072 - AXL F AI2 AO2 1H  
