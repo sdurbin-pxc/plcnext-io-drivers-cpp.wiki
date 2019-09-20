@@ -46,7 +46,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     PN# 2688022, AXL F DI16/4 2F  
     PN# 2701224, AXL F DI16/4 XC 2F  
 
-  * AXLF_DI8  
+  * [AXLF_DI8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DI8)  
     PN# 2700684, AXL F DI8/2 110/220DC 1F  
     PN# 2702783, AXL F DI8/2 24DC 1F  
     PN# 2702654, AXL F DI8/2 48/60DC 1F  
@@ -58,7 +58,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
       * [AXLF_DI8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DI8)  
       * [AXLF_DO8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DO8)  
 
-  * AXLF_DO8  
+  * [AXLF_DO8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DO8)  
     PN# 2688381, AXL F DO8/2 2A 1H  
     PN# 1035427, AXL F DO8/2 2A XC 1H  
 
