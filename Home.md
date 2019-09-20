@@ -55,8 +55,8 @@ Welcome to the plcnext-io-drivers-cpp wiki!
          PN# 2701916, AXL F DI8/1 DO8/1 1H  
          PN# 2702017, AXL F DI8/1 DO8/1 XC 1H  
          PN# 2702071, AXL F DI8/3 DO8/3 2H  
-      * [AXLF_DI8](x)  
-      * [AXLF_DO8](x)  
+      * [AXLF_DI8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DI8)  
+      * [AXLF_DO8](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DO8)  
 
   * AXLF_DO8  
     PN# 2688381, AXL F DO8/2 2A 1H  
