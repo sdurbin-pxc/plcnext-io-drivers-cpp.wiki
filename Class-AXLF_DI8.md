@@ -1,4 +1,4 @@
-Represents a DI8 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates eight DI8_Channel classes that represent the physical I/O.  
+Represents a DI8 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates eight (DI8_Channel)[https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DI8] classes that represent the physical I/O.  
 
 ## Supports Part Numbers:    
 2700684 - AXL F DI8/2 110/220DC 1F  
@@ -17,7 +17,7 @@ All of the functionality for this module resides in the channel classes.
 
 ## Public Members  
 
-### channel: DI8_Channel*[8]  
+### channel: [DI8_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_DI8)*[8]  
 
 An array of eight pointers to instantiated DI8_Channel classes.  
 
