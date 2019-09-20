@@ -17,9 +17,9 @@ All of the functionality for this module resides in the channel classes.
 
 ## Public Members  
 
-### channel: AI2_Channel*[8]  
+### channel: DI8_Channel*[8]  
 
-An array of eight pointers to instantiated AI2_Channel classes.  
+An array of eight pointers to instantiated DI8_Channel classes.  
 
 ### Quick snippet example of utilizing the class/channels:  
 
