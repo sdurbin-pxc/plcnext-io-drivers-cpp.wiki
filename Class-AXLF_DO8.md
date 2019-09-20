@@ -1,8 +1,8 @@
 Represents a DO8 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates eight DO8_Channel classes that represent the physical I/O.  
 
 ## Supports Part Numbers:    
-2688381 - AXL F DO8/2 2A 1H
-1035427 - AXL F DO8/2 2A XC 1H
+2688381 - AXL F DO8/2 2A 1H  
+1035427 - AXL F DO8/2 2A XC 1H  
 
 ## Inherits: AXLModule  
 
