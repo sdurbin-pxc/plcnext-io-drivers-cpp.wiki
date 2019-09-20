@@ -1,9 +1,9 @@
 Represents a DI8 card that is connected to an AXC 2152 controller.  This class inherits the AXLModule's functionality, and instantiates eight DI8_Channel classes that represent the physical I/O.  
 
-## Supports Part Numbers:  
-2700684 - AXL F DI8/2 110/220DC 1F
-2702783 - AXL F DI8/2 24DC 1F
-2702654 - AXL F DI8/2 48/60DC 1F
+## Supports Part Numbers:    
+2700684 - AXL F DI8/2 110/220DC 1F  
+2702783 - AXL F DI8/2 24DC 1F  
+2702654 - AXL F DI8/2 48/60DC 1F  
 
 ## Inherits: AXLModule  
 
@@ -19,9 +19,9 @@ All of the functionality for this module resides in the channel classes.
 
 ### channel: AI2_Channel*[8]  
 
-An array of eight pointers to instantiated AI2_Channel classes.
+An array of eight pointers to instantiated AI2_Channel classes.  
 
-### Quick snippet example of utilizing the class/channels:
+### Quick snippet example of utilizing the class/channels:  
 
 ```
 AXLF_DI8* di8 = dynamic_cast<AXLF_DI8*>(axlModules[0]);
