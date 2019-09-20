@@ -19,7 +19,7 @@ All of the functionality for this module resides in the channel classes.
 ### ai2: struct AXL_AI2   
 
 AXL_AI2 is a structure that contains two AI2_Channel pointers:  
-Also, the channels are wrapped in a structure to maintain similar use-patterns between modules:  
+The channels are wrapped in a structure to maintain similar use-patterns between modules:  
 ```
 struct
 {
@@ -30,7 +30,7 @@ struct
 ### ao2: struct AXL_AO2
 
 The AXL_AO2 is a structure that contains two AO2_Channel pointers.  
-Also, the channels are wrapped in a structure to maintain similar use-patterns between modules:  
+The channels are wrapped in a structure to maintain similar use-patterns between modules:  
 ```
 struct
 {
