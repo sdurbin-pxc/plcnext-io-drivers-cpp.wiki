@@ -23,7 +23,7 @@ read diagnostics   |               |
 +-------+-------+  +-------+-------+  +-------+-------+
 |               |  |               |  |               |      module specific
 |               |  |               |  |               |  <-+ functionality
-|   AXLF_AI8    |  |   AXLF_DI16   |  |   AXLF_...    |      and enumeration
+|   AXLF_AI8    |  |   AXLF_DI16   |  |     AXLF_*    |      and enumeration
 |               |  |               |  |               |
 |               |  |               |  |               |
 +---------------+  +---------------+  +---------------+
@@ -33,7 +33,7 @@ read diagnostics   |               |
 +-------+-------+  +-------+-------+  +-------+-------+
 |               |  |               |  |               |      channel specific
 |               |  |               |  |               |  <-+ functionality and
-|  AI8_Channel  |  |  DI16_Channel |  |  DI16_Channel |      enumeration
+|  AI8_Channel  |  |  DI16_Channel |  |  *_Channel    |      enumeration
 |               |  |               |  |               |
 |               |  |               |  |               |
 +---------------+  +---------------+  +---------------+
