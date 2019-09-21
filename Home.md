@@ -15,7 +15,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
     Also, the supported module part number and names are listed under the class for reference.
 
   * [AXLF_AI2AO2](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLF_AI2AO2)  
-         [PN# 2702072, AXL F AI2 AO2 1H](](https://www.phoenixcontact.com/online/portal/us/?uri=pxc-oc-itemdetail:pid=2702072)    
+         [PN# 2702072, AXL F AI2 AO2 1H](https://www.phoenixcontact.com/online/portal/us/?uri=pxc-oc-itemdetail:pid=2702072)  
          [PN# 1035429, AXL F AI2 AO2 XC 1H](https://www.phoenixcontact.com/online/portal/us/?uri=pxc-oc-itemdetail:pid=1035429)   
       * [AI2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AI2_Channel)  
       * [AO2_Channel](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AO2_Channel)  
