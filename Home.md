@@ -4,7 +4,7 @@ Welcome to the plcnext-io-drivers-cpp wiki!
 
 #### Class Descriptions 
 
-* [AXC2152](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXC2152)  
+* [Axiobus](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-Axiobus)  
     PN# 2404267, AXC F 2152  [[product link](https://www.phoenixcontact.com/online/portal/us/?uri=pxc-oc-itemdetail:pid=2404267)]  
 * [AXLModule](https://github.com/sdurbin-pxc/plcnext-io-drivers-cpp/wiki/Class-AXLModule)  
 
