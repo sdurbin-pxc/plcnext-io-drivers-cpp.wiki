@@ -4,13 +4,24 @@ Axiobus is the main class that connects to the hardware, or PLCnext runtime’s 
  
 ### Axiobus(void)  
  
-The default constructor initializes the library to interface with the I/O via the "PLCnext", and the process data is in "CYCLIC" mode.  This is the same as calling the subsequent constructor with the following parameters:  Axiobus(PLCNEXT, CYCLIC). See below for more information.
+The default constructor initializes the library to interface with the I/O via the "PLCNEXT", and the process data is in "CYCLIC" mode.  This is the same as calling the subsequent constructor with the following parameters:  Axiobus(PLCNEXT, CYCLIC). See below for more information.
 
 ---
 
-### Axiobus(Interface, BusMode)
+### Axiobus(DataInterface, BusMode)
 
-**Parameters**: Interface, BusMode  
+**Parameters**:  
+
+  * DataInterface (enumerated in Axiobus class):  
+    * DIRECT:  Use device hardware directly.  Only use if PLCnext Engineer runtime is shut down.
+    * PLCNEXT: Use PLCnext Engineer shared memory interface.  PLCnext Engineer must be running.
+
+  * BusMode (enumerated in Axiobus class):  
+    * CYCLIC: A thread is created and data reads and writes are committed on a cycle.
+    * EXPLICIT:  Process data is only committed or read from the hardware with "readInputs()" and "writeOutputs()" commands.
+                 This is to be used if process data consistency is needed between sequential code operations.
+
+    **Note:** Only CYCLIC mode is currently available for the PLCNEXT DataInterface.
 
 ---  
 
