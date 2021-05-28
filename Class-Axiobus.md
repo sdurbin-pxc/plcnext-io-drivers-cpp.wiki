@@ -1,10 +1,18 @@
-The AXC2152 is the main class that connects to the PLCnext runtime’s shared memory to enable communication to I/O modules and receive system diagnostic information. The class scans the I/O modules, and initiates the appropriate subclasses needed to utilize them.  
+Axiobus is the main class that connects to the hardware, or PLCnext runtime’s shared memory to enable communication to I/O modules and receive system diagnostic information. The class scans the I/O modules, and initiates the appropriate subclasses needed to utilize them.  
 
-## Constructor  
+## Constructors
  
-### AXC2152(void)  
+### Axiobus(void)  
  
-The constructor initializes the memory mapping to attach to the I/O module driver and attempts to scan the available modules. If the mapping or scanning of the modules fail, the initialized property will be set to false, and the corresponding error will be reflected in initError.  To re-attempt initialization, the initialize function can be called.  
+The default constructor initializes the library to interface with the I/O via the "PLCnext", and the process data is in "CYCLIC" mode.  This is the same as calling the subsequent constructor with the following parameters:  Axiobus(PLCNEXT, CYCLIC). See below for more information.
+
+---
+
+### Axiobus(Interface, BusMode)
+
+**Parameters**: Interface, BusMode  
+
+---  
 
 ## Public Functions  
 
