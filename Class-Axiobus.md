@@ -18,7 +18,7 @@ The default constructor initializes the library to interface with the I/O via th
 
   * BusMode (enumerated in Axiobus class):  
     * CYCLIC: A thread is created and data reads and writes are committed on a cycle.
-    * EXPLICIT:  Process data is only committed or read from the hardware with "readInputs()" and "writeOutputs()" commands.
+    * EXPLICIT:  Process data is only committed or read from the hardware with "**readInputs()**" and "**writeOutputs()**" commands.
                  This is to be used if process data consistency is needed between sequential code operations.
 
     **Note:** Only CYCLIC mode is currently available for the PLCNEXT DataInterface.
