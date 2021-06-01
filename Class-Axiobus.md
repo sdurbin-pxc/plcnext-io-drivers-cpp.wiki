@@ -89,4 +89,46 @@ Returns if the class has been attached to the shared memory of the driver.
  
 **true**: Class is initialized.  
 **false**: Class is not initialized.  
+
+---
+
+### enablePLCnextOutputs(void)  
+ 
+Only used in PLCNEXT DataInterface.<br>Enables the class to set process data outputs.<br>PLCnext Runtime won't be able to set outputs.<br>By default this is disabled.
+ 
+**Parameters**: None 
+ 
+**Returns**:  void
+
+---
+
+### disablePLCnextOutputs(void)  
+ 
+Only used in PLCNEXT DataInterface.  Disable the class from setting data outputs.  By default this is disabled.
+ 
+**Parameters**: None 
+ 
+**Returns**:  void
+
+---
+
+### readInputs(void)  
+ 
+Only used in DIRECT/EXPLICIT DataInterface.
+Reads the process data from the hardware into channel classes.
+ 
+**Parameters**: None 
+ 
+**Returns**:  void
+
+---
+
+### writeOutputs(void)  
+ 
+Only used in DIRECT/EXPLICIT DataInterface.
+Writes data that is in the channel classes to the physical interface.
+ 
+**Parameters**: None 
+ 
+**Returns**:  void
  
